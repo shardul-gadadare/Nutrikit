@@ -1,4 +1,4 @@
-# Cloud Native(AWS) AI-powered Nutrition Assistant
+# Nutrikit - Cloud Native(AWS) AI-powered Nutrition Assistant
 
 An AI-powered serverless application that allows users to upload food images and receive real-time nutrition insights and personalized dietary recommendations.
 
